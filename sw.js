@@ -1,6 +1,6 @@
 // Keeps the app's own files, so that it opens without internet. The build fills in the version and the file names.
-const CACHE = 'lifeos-phone-89e9d7df7390';
-const FILES = ["./","./apple-touch-icon.png","./assets/fira-sans-latin-400-normal-a0AnQzuD.woff2","./assets/fira-sans-latin-600-normal-CXKlxLG9.woff2","./assets/fira-sans-latin-700-normal-CRhwpWTq.woff2","./assets/fira-sans-latin-800-normal-Cs3RH8Mk.woff2","./assets/index-DHCfe22R.css","./assets/index-ScmkYvPB.js","./assets/stix-two-text-latin-700-normal-DKp3ysJt.woff2","./icon-192.png","./icon-512.png","./icon-maskable-512.png","./index.html","./licences.txt","./manifest.webmanifest"];
+const CACHE = 'lifeos-phone-51ad4fbf0411';
+const FILES = ["./","./apple-touch-icon.png","./assets/fira-sans-latin-400-normal-a0AnQzuD.woff2","./assets/fira-sans-latin-600-normal-CXKlxLG9.woff2","./assets/fira-sans-latin-700-normal-CRhwpWTq.woff2","./assets/fira-sans-latin-800-normal-Cs3RH8Mk.woff2","./assets/index-C_R8pSQO.js","./assets/index-DHCfe22R.css","./assets/stix-two-text-latin-700-normal-DKp3ysJt.woff2","./icon-192.png","./icon-512.png","./icon-maskable-512.png","./index.html","./licences.txt","./manifest.webmanifest"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
